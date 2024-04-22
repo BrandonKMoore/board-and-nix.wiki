@@ -1,13 +1,11 @@
 
 ## User Profiles
-
 * **CREATE:** New users will be able to create a new profile.
 * **READ:** Users will be able to view their profile details.
 * **UPDATE:** Users will be able update their profile information.
 * **DELETE:** Users will be able to delete their profile.
 
 ## Products
-
 * **CREATE:** Site owner will be able to create a new product.
 * **READ:** Users will be able to view their profile details.
 * **UPDATE:** Site owner will be able to update product information.
