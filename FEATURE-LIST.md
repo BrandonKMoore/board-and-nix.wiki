@@ -17,14 +17,14 @@
 * **UPDATE:** Users will be able update comments they've created.
 * **DELETE:** Users will be able to delete their comment.
 
-## Likes
-* **CREATE:** Users will be able to like products.
-* **READ:** Users will be able to noticed they liked a product and see all liked products in one location..
-* **DELETE:** Users will be able to delete their like from products.
-
 ## Shopping Cart (Order)
 * **CREATE:** Users will be able to place order.
 * **READ:** Users will be able to see what's currently in their virtual shopping cart..
 * **UPDATE:** Users will be able update the quantity and color of the products in their shopping cart.
 * **DELETE:** Users will be able to remove items from their shopping cart.
+
+## Likes
+* **CREATE:** Users will be able to like products.
+* **READ:** Users will be able to noticed they liked a product and see all liked products in one location..
+* **DELETE:** Users will be able to delete their like from products.
 
