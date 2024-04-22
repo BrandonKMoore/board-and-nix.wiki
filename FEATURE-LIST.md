@@ -24,7 +24,7 @@
 * **READ:** Users will be able to noticed they liked a product and see all liked products in one location..
 * **DELETE:** Users will be able to delete their like from products.
 
-##Shopping Cart (Order)
+## Shopping Cart (Order)
 * **CREATE:** Users will be able to place order.
 * **READ:** Users will be able to see what's currently in their virtual shopping cart..
 * **UPDATE:** Users will be able update the quantity and color of the products in their shopping cart.
