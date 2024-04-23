@@ -1,1 +1,1 @@
-![image](https://github.com/BrandonKMoore/board-and-nix/assets/29231908/dd74a0bb-6b8a-4699-922e-5c2fe57fee34)
+![image](https://github.com/BrandonKMoore/board-and-nix/assets/29231908/1192863f-f00c-4749-b6b9-3dcdcb59c766)
