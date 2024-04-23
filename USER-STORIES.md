@@ -20,3 +20,11 @@
 * As an unregistered user I would like to be able to click a button labeled "Demo User" to gain access as a normal user for site testing.
   * When on the login modal:
     * I can click on the demo user button to log in.
+
+## 1. Products
+### Viewing Products
+* As a user, logged in or out, I want to be able to view the products
+  * When a product is click I would like to be navigated to a product page dedicated to the product I clicked
+
+
+## 2. Reviews
