@@ -4,4 +4,4 @@
 ![image](https://github.com/BrandonKMoore/board-and-nix/assets/29231908/3a68abdf-15d3-4941-aac7-692571b2252e)
 
 # Product Page
-![image](https://github.com/BrandonKMoore/board-and-nix/assets/29231908/cbbb23a8-ed77-4534-8d55-8b2abfa22aba)
+![image](https://github.com/BrandonKMoore/board-and-nix/assets/29231908/5abf2212-161b-4095-a2db-813f7b3c1cdb)
