@@ -1,4 +1,5 @@
 # Users
+***
 ## Sign Up
 * As an unregistered user I want to be able to sign up for the website via a sign-up form.
   * When prompted with a modal to sign up:
@@ -19,4 +20,3 @@
 * As an unregistered user I would like to be able to click a button labeled "Demo User" to gain access as a normal user for site testing.
   * When on the login modal:
     * I can click on the demo user button to log in.
-
