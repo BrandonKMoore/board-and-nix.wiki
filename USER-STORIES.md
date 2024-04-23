@@ -53,9 +53,37 @@
       * contains a cancel button that closes the modal without deletion of the product
       * has text asking if I am sure that I want to delete the product with products name
 
-
-
-
-
-
 ## 2. Reviews
+### Creating a review
+* As a logged in user I want to be able to post a review.
+  * When on product page I would like to see a leave review button near the review section.
+  * When leave review button is clicked I should:
+    * have space where I can type in my review.
+    * have a submit and cancel button to accompany that additional space.
+    * be able to click submit button to submit the review I wish to leave.
+  * After submission of the review:
+    * the space to leave a review and it's buttons should disappear
+    * the review should be able to be seen inside of the review section.
+
+### Viewing Reviews 
+* As a logged in user I want to be able to see product reviews.
+  * When on the product page I would like to be able to see the review section for the product
+    * In the review section I would like to be able to see the name, rating and review the user left for the product.
+    * I would like to be able to scroll, separately from the product page, through the reviews for the product.
+
+### Updating Review
+* As a logged in user I want to be able to edit my reviews
+  * When on the product page I would like to be able to see an edit button near the reviews I've created
+  * When clicking the edit button:
+    * I should see the leave a review section populate with the comment and stars already populated for the review.
+    * I will like to see a update and cancel button near the leave a review section.
+  * When a review is updated I would like to see the review update in the list of reviews as well.
+
+### Deleting Review
+* As a logged in user I want to be able to delete my reviews
+  * When on the product page I would like to be able to see a delete button near the reviews I've created
+  * When the delete button is clicked I would like to see a confirmation modal that:
+    * confirms whether or not I would like to delete this review
+    * has a delete button that will confirm and delete the review
+    * has a cancel button that will exit the modal without deleting the review
+
