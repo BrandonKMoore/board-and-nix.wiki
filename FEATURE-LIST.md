@@ -23,8 +23,9 @@
 * **UPDATE:** Users will be able update the quantity and color of the products in their shopping cart.
 * **DELETE:** Users will be able to remove items from their shopping cart.
 
-## Likes
-* **CREATE:** Users will be able to like products.
-* **READ:** Users will be able to noticed they liked a product and see all liked products in one location..
-* **DELETE:** Users will be able to delete their like from products.
+## Wishlist
+* **CREATE:** Users will be able to add products to wishlist.
+* **READ:** Users will be able to view their wishlist.
+* **UPDATE:** Users will be able to add, remove, or change order of items on wishlist.
+* **DELETE:** Users will be able to delete wishlist.
 
